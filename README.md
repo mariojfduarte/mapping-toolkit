@@ -148,6 +148,8 @@ Anyone can start a chapter! See a list of current Maptime chapters [here](http:/
 [Ushahidi - Crowdmapping](https://wiki.ushahidi.com/) -- Free, open source, downloadable, flagship product
 
 [MapBox](http://www.mapbox.com/) -- Pick from a dozen beautifully designed maps and add it to your application in just a few seconds. Our mobile iOS and Android SDKs and our JavaScript API for the web make it easy. Everything is open source
+[Mapbase](https://mapbase.dev/) -- Location registry API for official locations, custom zones, hierarchy, geometry, and SEO-ready location context
+
 
 [QGIS](http://www.qgis.org/en/site/) -- Free and Open Source Geographic Information System
 
